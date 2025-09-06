@@ -1,0 +1,4 @@
+Please upload a chat file from your Whatsapp.
+Keep in mind these 2 points: 
+---> The file must be in .txt format
+---> The chat must be in 24hr format
